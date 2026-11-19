@@ -72,22 +72,17 @@ NIM A are also a good fit but Rad Meas is more about measurement specifically, s
 	1. [x] with and without gamma component
 12. [x] L vs E
 13. [x] L spectra comparison between mono and ToF-derived
-14. [ ] Stepped L spectra from broad spectrum
-15. [ ] Comparison 5 MeV
-16. [ ] Comparison 14.1 MeV 
-	1. [ ] PTB broad
-	2. [ ] AMANDE
-	3. [ ] n-lab
-17. [ ] L vs E
+14. [x] Stepped L spectra from broad spectrum
+15. [ ] L vs E
 	1. [ ] Broad spectrum
 	2. [ ] Monoenergetics
 	3. [ ] Laplace et al.
 	4. [ ] Fit
-18. [ ] Efficiency plot
-19. [ ] Mono unfolding
-20. [ ] AmBe PSD for EJ-301 and this detector
-21. [ ] AmBe neutron L spectrum
-22. [ ] AmBe unfolded E spectrum
+16. [ ] Efficiency plot
+17. [ ] Mono unfolding
+18. [ ] AmBe PSD for EJ-301 and this detector
+19. [ ] AmBe neutron L spectrum
+20. [ ] AmBe unfolded E spectrum
 
 # First draft meeting 
 - Can I send Andy functions with variables or should I send lines to plot?

@@ -100,21 +100,9 @@
               "icon": "lucide-file",
               "title": "MSc paper"
             }
-          },
-          {
-            "id": "814bd384c381cbd8",
-            "type": "leaf",
-            "state": {
-              "type": "release-notes",
-              "state": {
-                "currentVersion": "1.15.1"
-              },
-              "icon": "lucide-book-up",
-              "title": "Release Notes 1.15.1"
-            }
           }
         ],
-        "currentTab": 6
+        "currentTab": 5
       }
     ],
     "direction": "vertical"
@@ -235,6 +223,7 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "MSc/To-Do files/MSc paper.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -277,7 +266,7 @@
       "workspaces:Manage workspace layouts": false
     }
   },
-  "active": "814bd384c381cbd8",
+  "active": "61878c0766683585",
   "lastOpenFiles": [
     "PhD/PhD Kanban.md",
     "MSc/To-Do files/MSc paper.md",
