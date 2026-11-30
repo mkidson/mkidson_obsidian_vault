@@ -116,19 +116,19 @@ NIM A are also a good fit but Rad Meas is more about measurement specifically, s
 
 # To-do 30/11
 - [ ] References
-- [ ] Read through Andy's work and check for grammar and so on
-- [ ] Why is the x not at the optimal?
-	- [ ] Because it is, that's just a plotting artefact
+- [x] Read through Andy's work and check for grammar and so on
+- [x] Why is the x not at the optimal?
+	- [x] Because it is, that's just a plotting artefact
 - [ ] Talk about why we choose t_long to be what it is
 - [ ] Thin vs thick target in the n-lab STNG
 - [ ] ~17 MeV (not sure what the issue is here)
-- [ ] Some comments on the ToF paragraph to fix
-- [ ] State the neutron mass
-- [ ] Redo the words after the response function plot
+- [x] Some comments on the ToF paragraph to fix
+- [x] State the neutron mass
+- [x] Redo the words after the response function plot
 - [x] Send the data for the mono and tof comparisons
-- [ ] Fix the words for table 3 caption
-- [ ] Start of simulation paragraph
-- [ ] Comments on the equation explanation
-- [ ] Final L_mod equation explain to Andy
+- [x] Fix the words for table 3 caption
+- [x] Start of simulation paragraph
+- [x] Comments on the equation explanation
+- [x] Final L_mod equation explain to Andy
 - [ ] Unfolding and conclusion
 	- [x] Plots and data
