@@ -125,9 +125,10 @@ NIM A are also a good fit but Rad Meas is more about measurement specifically, s
 - [ ] Some comments on the ToF paragraph to fix
 - [ ] State the neutron mass
 - [ ] Redo the words after the response function plot
-- [ ] Send the data for the mono and tof comparisons
+- [x] Send the data for the mono and tof comparisons
 - [ ] Fix the words for table 3 caption
 - [ ] Start of simulation paragraph
 - [ ] Comments on the equation explanation
 - [ ] Final L_mod equation explain to Andy
 - [ ] Unfolding and conclusion
+	- [x] Plots and data
