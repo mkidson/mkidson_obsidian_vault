@@ -110,4 +110,24 @@ NIM A are also a good fit but Rad Meas is more about measurement specifically, s
 	- MAXED not GRAVEL
 - Show the input and refolded spectra (like thesis)
 - What is "agreement" with the AmBe unfolding
-- 
+
+
+
+
+# To-do 30/11
+- [ ] References
+- [ ] Read through Andy's work and check for grammar and so on
+- [ ] Why is the x not at the optimal?
+	- [ ] Because it is, that's just a plotting artefact
+- [ ] Talk about why we choose t_long to be what it is
+- [ ] Thin vs thick target in the n-lab STNG
+- [ ] ~17 MeV (not sure what the issue is here)
+- [ ] Some comments on the ToF paragraph to fix
+- [ ] State the neutron mass
+- [ ] Redo the words after the response function plot
+- [ ] Send the data for the mono and tof comparisons
+- [ ] Fix the words for table 3 caption
+- [ ] Start of simulation paragraph
+- [ ] Comments on the equation explanation
+- [ ] Final L_mod equation explain to Andy
+- [ ] Unfolding and conclusion
