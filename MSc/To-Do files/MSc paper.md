@@ -131,4 +131,5 @@ NIM A are also a good fit but Rad Meas is more about measurement specifically, s
 - [x] Comments on the equation explanation
 - [x] Final L_mod equation explain to Andy
 - [ ] Unfolding and conclusion
-	- [x] Plots and data
+	- [ ] Plots and data
+	- [ ] Need to just collate the ambe unfolding and refolding data for Andy.
