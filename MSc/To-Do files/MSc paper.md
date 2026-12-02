@@ -119,9 +119,9 @@ NIM A are also a good fit but Rad Meas is more about measurement specifically, s
 - [x] Read through Andy's work and check for grammar and so on
 - [x] Why is the x not at the optimal?
 	- [x] Because it is, that's just a plotting artefact
-- [ ] Talk about why we choose t_long to be what it is
-- [ ] Thin vs thick target in the n-lab STNG
-- [ ] ~17 MeV (not sure what the issue is here)
+- [x] Talk about why we choose t_long to be what it is
+- [x] Thin vs thick target in the n-lab STNG
+- [x] ~17 MeV (not sure what the issue is here)
 - [x] Some comments on the ToF paragraph to fix
 - [x] State the neutron mass
 - [x] Redo the words after the response function plot
@@ -130,6 +130,6 @@ NIM A are also a good fit but Rad Meas is more about measurement specifically, s
 - [x] Start of simulation paragraph
 - [x] Comments on the equation explanation
 - [x] Final L_mod equation explain to Andy
-- [ ] Unfolding and conclusion
-	- [ ] Plots and data
+- [x] Unfolding and conclusion
+	- [x] Plots and data
 	- [x] Need to just collate the ambe unfolding and refolding data for Andy.
