@@ -31,6 +31,7 @@ kanban-plugin: board
 - [ ] Cs spectrum for various levels of long integral. See if the energy resolution changes
 - [ ] [[MSc paper]]
 - [ ] optimised sipm flat spot size to tanya
+- [ ] [[Francois meeting pres]]
 
 
 ## Completed
